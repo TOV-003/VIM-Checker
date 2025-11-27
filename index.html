@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIM Checker</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="flex flex-col items-center bg-[#FFF0D8] gap-4 min-h-screen justify-center"
+  >
+    <h1 class="font-ls text-6xl">VIM CHECKER</h1>
+    <h2 class="font-ls text-2xl font-light text-center w-[75%]">
+      A VIN is a Vehicle Identification Number. It is a unique 17-character
+      alphanumeric code assigned to every motor vehicle manufactured since 1981,
+      serving as the vehicle's unique identifier or "fingerprint." No two
+      vehicles in operation have the same VIN.
+    </h2>
+    <div class="flex flex-col lg:flex-row gap-4">
+      <input
+        type="text"
+        name="username"
+        id="vim"
+        placeholder="Enter VIM here"
+        class="h-6 lg:h-16 lg:w-4xl bg-white text-lg lg:text-3xl font-ls font-light text-gray-400 rounded-lg lg:rounded-3xl border-2 border-gray-400 px-9 py-4"
+      />
+      <button
+        id="submit"
+        class="h-6 lg:h-16 bg-green-800 hover:bg-green-600 text-lg lg:text-3xl font-ls font-light text-white rounded-md lg:rounded-3xl border-2 border-green-900 px-9 py-4 cursor-pointer"
+      >
+        Search
+      </button>
+    </div>
+    <div
+      id="results"
+      class="font-ls text-2xl font-light text-center w-[75%]"
+    ></div>
+    <h3
+      class="fixed bottom-0 left-0 right-0 font-ls text-lg font-bold text-center"
+    >
+      VIN decoding and vehicle data sourced from the National Highway Traffic
+      Safety Administration (NHTSA) vPIC API.
+    </h3>
+  </body>
+  <script src="script.js"></script>
+</html>
